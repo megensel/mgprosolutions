@@ -1,0 +1,168 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Basic styles */
+body {
+  background-color: #f9fafb;
+  color: #1f2937;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: 'Inter', sans-serif;
+  font-weight: 600;
+}
+
+h1 {
+  font-size: 2.25rem;
+  line-height: 2.5rem;
+}
+
+h2 {
+  font-size: 1.875rem;
+  line-height: 2.25rem;
+}
+
+h3 {
+  font-size: 1.5rem;
+  line-height: 2rem;
+}
+
+h4 {
+  font-size: 1.25rem;
+  line-height: 1.75rem;
+}
+
+p {
+  color: #4b5563;
+  line-height: 1.625;
+}
+
+/* Responsive typography */
+@media (min-width: 768px) {
+  h1 {
+    font-size: 3rem;
+    line-height: 1;
+  }
+
+  h2 {
+    font-size: 2.25rem;
+    line-height: 2.5rem;
+  }
+
+  h3 {
+    font-size: 1.875rem;
+    line-height: 2.25rem;
+  }
+
+  h4 {
+    font-size: 1.5rem;
+    line-height: 2rem;
+  }
+}
+
+/* Smooth scrolling handled by Lenis - disable native smooth scroll */
+html {
+  scroll-behavior: auto;
+}
+
+/* Component styles */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.75rem 1.5rem;
+  font-weight: 500;
+  border-radius: 0.5rem;
+  transition: all 0.3s;
+  cursor: pointer;
+}
+
+.btn:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(0, 0, 0, 0.1);
+}
+
+.btn-primary {
+  background-color: #1770C8;  /* Royal Blue */
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: #122745;  /* Primary Navy */
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px -3px rgba(23, 112, 200, 0.3);
+}
+
+.btn-secondary {
+  background-color: #FF7C2D;  /* Orange Accent */
+  color: white;
+}
+
+.btn-secondary:hover {
+  background-color: #F97D22;  /* Support Orange */
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px -3px rgba(255, 124, 45, 0.3);
+}
+
+.btn-outline {
+  border: 2px solid #1770C8;  /* Royal Blue */
+  color: #1770C8;
+  background-color: transparent;
+}
+
+.btn-outline:hover {
+  background-color: #1770C8;
+  color: white;
+}
+
+.container {
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1rem;
+  padding-right: 1rem;
+  max-width: 80rem;
+}
+
+.section {
+  padding-top: 3rem;
+  padding-bottom: 3rem;
+}
+
+@media (min-width: 768px) {
+  .section {
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+  }
+}
+
+.card {
+  background-color: white;
+  border-radius: 0.75rem;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  padding: 1.5rem;
+  transition: all 0.3s;
+}
+
+.card:hover {
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  transform: translateY(-4px);
+}
+
+/* Gradient backgrounds for sections */
+.gradient-blue {
+  background: linear-gradient(135deg, #1770C8 0%, #39B7FF 100%);  /* Royal Blue to Sky Blue */
+}
+
+.gradient-orange {
+  background: linear-gradient(135deg, #FF7C2D 0%, #FFB366 100%);  /* Orange Accent to Light Orange */
+}
+
+.gradient-dark {
+  background: linear-gradient(135deg, #122745 0%, #1770C8 100%);  /* Primary Navy to Royal Blue */
+}

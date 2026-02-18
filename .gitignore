@@ -1,0 +1,53 @@
+# Dependencies
+node_modules/
+.pnp/
+.pnp.js
+
+# Build outputs
+.next/
+out/
+build/
+dist/
+
+# Environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDE / Editor
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Testing
+coverage/
+
+# Windows reserved name (invalid path)
+nul
+
+# Misc
+*.log
+*.tsbuildinfo
+next-env.d.ts
+
+# Sitemap (generated)
+public/sitemap*.xml
+public/robots.txt
+
+# Screenshots and test files (dev only)
+*.png
+!public/**/*.png
+!assets/**/*.png
+test_*.py
+test_*.js
+verify-*.js
+final-screenshot.js
